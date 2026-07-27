@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: whitesmoke;
+}
+
+.header {
+    height: 400px;
+    background-image: url("../img/coffee-bgnd.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header > h1 {
+    font-size: 100px;
+    font-family: "Covered By Your Grace", cursive;
+    color: seagreen;
+    text-align: center;
+    padding-top:60px;
+
+}
+
+.main {
+    position: relative;
+}
+
+.left > div, .right > div {
+    margin: 20px 0;
+    border-bottom: 1px solid #e4bb97;
+    padding-bottom: 60px;
+    height: 100px;
+    overflow-y: auto;
+}
+
+.main div > h2 {
+    font-size: 28px;
+    font-weight: 900;
+    background-color: rgb(188 170 164 / 90%);
+    padding-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.main div > p {
+    color: #454;
+    font-weight: 500;
+    padding: 0 5px;
+    text-align: justify;
+    text-indent: 32px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.main div > a {
+    display: inline-block;
+    padding: 10px;
+    color: #234c36;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.left, .right {
+    width: 49%;
+    position: absolute;
+    top: 0;
+}
+
+.right {
+    right: 0;
+}
+
+.left {
+    left: 0;
+}
